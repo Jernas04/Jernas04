@@ -15,8 +15,9 @@ Currently working as a Junior Software Developer, porting and maintaining produc
 
 ## Featured Projects
 
-- **[Project name](link)**: one line on what it does and the tech used
-- **[Project name](link)**: one line on what it does and the tech used
+- **[HANNS](https://github.com/Ded08/HANNS)**: Flutter mobile ordering system. *Stack: Flutter, Dart, [backend/database]*
+- **[SerenAI](https://github.com/Jernas04/SerenAI)**: Personal project with AI features. *Stack: [Flutter/other], [AI model or API used]*
+- **[BCAED Website](https://github.com/Jernas04/bcaed-repo)**: Website I built for a client. *Stack: [HTML/CSS/JS or framework]*
 - **Speech-support app for people who stutter** (capstone): Flutter app with game features and BERT-based speech recognition. *Best in Capstone Project, CSTC.*
 
 ## Private Repositories
